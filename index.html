@@ -1,72 +1,60 @@
 <!DOCTYPE html>
-    <html lang="en">
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<html lang="en">
+<head>
+<script>document.documentElement.classList.add("js")</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zip Up | Layers for the wind</title>
+<meta name="description" content="A clothing shop page where a zip opens as you scroll, with jackets, sizes and a basket.">
+<link rel="icon" href="img/red.webp">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="#main">Zip Up</a>
+  <nav aria-label="Main"><a href="#make">Unzip</a><a href="#menu">Shop</a><a href="#about">Layers</a><a href="#find">Returns</a></nav>
+  <button id="open" type="button"></button>
+</div></header>
+<main id="main">
+<section class="hero" id="hero"><div class="stage">
+<div class="block" aria-hidden="true"></div>
+  <h1><span><i>Layers for</i></span> <span><i>the wind</i></span></h1>
+  <div class="prod"><img src="img/red.webp" alt="A woman in a red jacket over a white shirt" width="550" height="795"><img src="img/navy.webp" alt="A man in a navy jacket with red zips" width="650" height="900"></div>
+  <div class="say"><p>Jackets that close properly, and what goes under them.</p><a class="btn" href="#menu">See the jackets</a></div>
+</div></section>
 
-        <!--=============== FAVICON ===============-->
-        <link rel="shortcut icon" href="" type="image/x-icon">
+<section class="make" id="make"><div class="pin"><div class="wrap two">
+  <div class="show" aria-hidden="true"><div class="coat"><img src="img/print.webp" alt="" width="650" height="900" loading="lazy"><svg viewBox="0 0 400 540" preserveAspectRatio="none"><path id="zl" fill="#ff4d5e"/><path id="zr" fill="#e63c4e"/><path id="tl" fill="none" stroke="#fff" stroke-width="9" stroke-dasharray="7 6"/><path id="tr" fill="none" stroke="#fff" stroke-width="9" stroke-dasharray="7 6"/><g id="pull"><rect x="-17" y="-14" width="34" height="34" rx="8" fill="#1b1f3b"/><rect x="-8" y="16" width="16" height="52" rx="8" fill="#1b1f3b"/></g></svg></div></div>
+  <div><h2>Unzip</h2><ol id="steps">
+    <li><h3>Pull it slowly</h3><p>A good zip makes one sound from top to bottom.</p></li>
+    <li><h3>Wind stays outside</h3><p>A flap behind the teeth, all the way to your chin.</p></li>
+    <li><h3>Pockets you can find</h3><p>In the dark, with gloves, holding a dog.</p></li>
+    <li><h3>Light enough to fold</h3><p>It goes into its own pocket. Most people never get it back in.</p></li>
+  </ol></div>
+</div></div></section>
 
-        <!--=============== REMIXICONS ===============-->
-        
+<section class="menu" id="menu"><div class="wrap"><h2 class="rise">Shop</h2><div id="filter" role="group" aria-label="Filter"></div><ul id="list"></ul></div></section>
 
-        <!--=============== SWIPER CSS ===============-->
-        <link rel="stylesheet" href="">
-
-        <!--=============== CSS ===============-->
-        <link rel="stylesheet" href="">
-
-        <title>Responsive clothing ecommerce - Bedimcode</title>
-    </head>
-    <body>
-        <!--==================== HEADER ====================-->
-        <header class="header" id="header">
-            
-        </header>
-
-        <!--==================== MAIN ====================-->
-        <main class="main">
-            <!--==================== HOME ====================-->
-            <section class="home section" id="home">
-                
-            </section>
-
-            <!--==================== NEW ====================-->
-            <section class="new section" id="new">
-                
-            </section>
-
-            <!--==================== COLLECTION ====================-->
-            <section class="collection section" id="collection">
-                
-            </section>
-
-            <!--==================== PRODUCTS ====================-->
-            <section class="products section" id="products">
-                
-            </section>
-
-            <!--==================== BRANDS ====================-->
-            <section class="brand section">
-                
-            </section>
-        </main>
-
-        <!--==================== FOOTER ====================-->
-        <footer class="footer section">
-            
-        </footer>
-
-        <!--========== SCROLL UP ==========-->
-
-        
-        <!--=============== SCROLLREVEAL ===============-->
-        <script src=""></script>
-
-        <!--=============== SWIPER JS ===============-->
-        <script src=""></script>
-
-        <!--=============== MAIN JS ===============-->
-        <script src=""></script>
-    </body>
+<section class="about" id="about"><div class="wrap two">
+  <div><h2 class="rise">Three thin ones</h2><p class="rise">One thick coat is warm or too warm. Three thin layers are always right, because you can take one off.</p><p class="rise">Shirt, hoodie, shell. That is the whole system.</p></div>
+  <div class="pic2 rise"><img src="img/olive.webp" alt="A man in an olive bomber jacket over a grey shirt" width="550" height="795" loading="lazy"></div>
+</div></section>
+<section class="info" id="find"><div class="wrap two">
+  <div class="pic2 rise"><img src="img/cream.webp" alt="A man in a cream hoodie" width="550" height="795" loading="lazy"></div>
+  <div><h2 class="rise">Changed your mind?</h2><p class="rise">You have thirty days. Keep the label, use the same bag, and we pay the way back.</p><p class="rise"><a class="btn" href="#menu">Back to the shop</a></p></div>
+</div></section>
+</main>
+<footer>
+<p class="word" aria-hidden="true" style="font-size:min(30vw,480px)"><span style="--i:0">Z</span><span style="--i:1">i</span><span style="--i:2">p</span><span style="--i:3"> </span><span style="--i:4">u</span><span style="--i:5">p</span></p><div class="wrap foot"><p>Zip to the top. Yes, all the way.</p>
+  <p>This is a demo website. Prices and orders are examples.<br>Redesigned by <a href="https://github.com/Anjon771">Anjon</a></p>
+</div></footer>
+<dialog id="cart" aria-labelledby="ct"><h2 id="ct">Your basket</h2><ul id="rows"></ul>
+  <p class="total"><span>Total</span><span id="sum"></span></p>
+  <div class="acts"><button class="btn" id="pay" type="button">Place order</button><button id="shut" type="button">Close</button></div>
+  <p id="done" role="status"></p></dialog>
+<script src="data.js"></script>
+<script src="shop.js"></script>
+<script src="motion.js"></script>
+</body>
 </html>
